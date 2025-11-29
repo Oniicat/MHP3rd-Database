@@ -82,7 +82,7 @@ class _MyHomePageState extends State<MyHomePage> {
           children: [
             const Text('You are a'),
             Text(
-              'Bitch',
+              'Hehe',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
           ],
